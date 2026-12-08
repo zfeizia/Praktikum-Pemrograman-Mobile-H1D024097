@@ -56,3 +56,8 @@ https://github.com/user-attachments/assets/ecd6d98e-ca70-49fd-a456-c9fc9e396d2e
 Penerapan *Networking* dan arsitektur MVVM (*Model-View-ViewModel*) menggunakan Retrofit dan Gson untuk mengambil data JSON dari API, `StateFlow` untuk manajemen status UI (`Loading`, `Success`, `Error`), serta Coil (`AsyncImage`) untuk memuat gambar dari internet.
 
 [Video Demo Pertemuan 5](/Pertemuan%205.mp4)
+
+https://github.com/user-attachments/assets/ed771c95-22da-4995-9478-2b5f36153b79
+
+
+
